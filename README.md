@@ -1,6 +1,6 @@
 # Second-Brainly
 
-Second-Brainly is a modern Q&A platform designed to provide students and learners with a collaborative environment. Here, users can solve their academic doubts, contribute to others' questions, and share knowledge freely.
+Second-Brainly is a modern Storing platform designed to provide students and learners with a collaborative environment. Here, users can solve their academic doubts, contribute to others' questions, and share knowledge freely.
 
 ## Key Features
 - User-friendly interface built primarily with **TypeScript** (96%+) for type safety and scalability.
